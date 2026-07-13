@@ -182,17 +182,6 @@ Data-Driven Solutions
 
 ---
 
-## 📈 GitHub Analytics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=RenggoPandora&show_icons=true&rank_icon=github&theme=transparent"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RenggoPandora&layout=compact&theme=transparent"/>
-
-</div>
-
----
 
 ## 🔥 Contribution Streak
 
@@ -231,14 +220,6 @@ interests:
 ```
 
 ---
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-![Snake animation](https://github.com/RenggoPandora/RenggoPandora/blob/output/github-contribution-grid-snake.svg)
-
-</div>
 
 ---
 
